@@ -58,4 +58,4 @@ Shared types (`Config`, `CssClass`, `AnalysisResult`, …) are in `include/commo
 
 ## Build graph
 
-CMake produces `css_checker` and `css_checker_tests` (tests link the same library sources except `main.cpp`). CI builds and tests on Linux and Windows (`.github/workflows/build.yml`). Alternate entry points: `Makefile`, `build.sh`, `build.bat` — CMake + `ctest` remains the documented path.
+CMake produces `css_checker` and `css_checker_tests` (tests link the same library sources except `main.cpp`). Run the CMake build and CTest locally on Linux and Windows for cross-platform changes. Alternate entry points: `Makefile`, `build.sh`, `build.bat` — CMake + `ctest` remains the documented path.

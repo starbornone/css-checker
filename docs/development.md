@@ -16,12 +16,11 @@ css-checker/
   tests/              test_checker.cpp
   docs/               This documentation set
   roadmap/            Todo / completed / cancelled JSON
-  .github/workflows/  Linux + Windows build and test
 ```
 
 ## Configure, build, test
 
-Preferred (matches README and CI):
+Use the same local CMake workflow as the README.
 
 ```bash
 cmake -S . -B build
@@ -29,7 +28,7 @@ cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-CI (`.github/workflows/build.yml`) runs the same on `ubuntu-latest` and `windows-latest` for every push and pull request.
+Run these commands on Linux and Windows when changing platform-dependent behavior.
 
 There is **no** project-enforced clang-format, clang-tidy, or sanitizer job. Prefer the warning levels already set in CMake (`/W4` on MSVC, `-Wall -Wextra -pedantic` elsewhere).
 
